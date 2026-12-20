@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+mediapipe
+pandas
+numpy
+Pillow
+streamlit-drawable-canvas
+streamlit-webrtc
+av
+imageio-ffmpeg
